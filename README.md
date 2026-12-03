@@ -70,4 +70,4 @@ The output helps organise initial checks before deeper investigation.
 
 ## Portfolio note
 
-This is an independently written demonstration project inspired by general application-support troubleshooting activities. It is not an original Daxtra internal script and contains no Daxtra code, customer information or confidential configuration.
+This is an independently written demonstration project inspired by general application-support troubleshooting activities. 
