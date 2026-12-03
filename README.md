@@ -1,6 +1,6 @@
 # Linux Application & API Troubleshooting Toolkit
 
-A small Bash portfolio project demonstrating practical Linux troubleshooting and support skills.
+A standalone Bash portfolio project demonstrating Linux troubleshooting and basic application/API diagnostic checks.
 
 ## What it checks
 
@@ -68,6 +68,6 @@ The output helps organise initial checks before deeper investigation.
 - HTTP status codes and log matches are indicators only; they do not establish root cause.
 - The script does not authenticate to APIs or send request bodies.
 
-## Portfolio note
+## Project note
 
-This is an independently written demonstration project inspired by general application-support troubleshooting activities. 
+This is a standalone personal portfolio demonstration. It is not associated with or copied from any previous employer's systems, code, configurations, logs, customer data or internal documentation.
