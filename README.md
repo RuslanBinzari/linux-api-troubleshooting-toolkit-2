@@ -70,4 +70,4 @@ The output helps organise initial checks before deeper investigation.
 
 ## Project note
 
-This is a standalone personal portfolio demonstration. It is not associated with or copied from any previous employer's systems, code, configurations, logs, customer data or internal documentation.
+This is a standalone personal portfolio demonstration built with generic examples. It contains no real customer data, credentials, private URLs or organisation-specific configurations.
